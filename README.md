@@ -6,7 +6,7 @@
 
 Edgewise is an automated trading system for [Kalshi](https://kalshi.com), the CFTC-regulated exchange for event contracts. You write a strategy that says what to buy. Edgewise handles everything else: signed API calls, sizing, risk limits, order placement, record keeping and settlement. It runs as unattended bots on a schedule.
 
-I use it to run four strategies with real money. Each one came out of my own research into where Kalshi markets are mispriced, and each was tested out of sample before it went live. The strategies and the research stay private. This repository is the engine they run on, plus one toy strategy so you can see the whole loop work.
+I use it to run four strategies with real money. Each one came out of my own research into where Kalshi markets are mispriced, and each was tested out of sample before it went live. The strategies and the research are private, however this repository is the engine they run on, plus one toy strategy so you can see the whole loop work.
 
 ## What it does
 
